@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+.vscode
+
+# Environment variables
+.env
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Uploads
+src/uploads/*
+!src/uploads/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+*.swp
+*.swo
+
+# PM2
+.pm2/
